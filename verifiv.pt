@@ -1,0 +1,11 @@
+nombre = input("Nombre: ").strip()
+num_carnet = input("Número de carnet: ").strip()
+
+print("\n" + "="*40)
+print("              INFORMACIÓN")
+print("="*40)
+print(f"NOMBRE : {nombre.upper()}")
+print(f"CARNET : {num_carnet}")
+print("="*40)
+print("\nEspera, lo confirmaremos en unos minutos.")
+print("Preguta la verificación al departamento de IND.") 
